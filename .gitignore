@@ -1,0 +1,6 @@
+master
+atom
+activator
+feeding
+*.o
+.DS_Store
